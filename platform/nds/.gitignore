@@ -1,0 +1,6 @@
+shared/
+build/
+*.nds
+*.elf
+*.map
+*.dump
